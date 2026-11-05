@@ -9,10 +9,10 @@ the final reports for each experiment version.
 
 | Repository | Purpose |
 | --- | --- |
-| [Source](https://github.com/kon172verma/intent-classifier) | Dataset, evaluations, fine-tuning code, reports, and experiment registry |
+| [Source](https://github.com/kon171verma/intent-classifier) | Dataset, evaluations, fine-tuning code, reports, and experiment registry |
 | [Experiments](https://huggingface.co/kon172verma/intent-classifier-experiments) | Versioned adapter artifacts and uploaded JSON reports |
 | [Release](https://huggingface.co/kon172verma/intent-classifier) | Selected merged models for release |
-| [Inference](https://github.com/kon172verma/intent-classifier-inference) | Downloads and benchmarks released models on inference engines and edge hardware |
+| [Inference](https://github.com/kon171verma/intent-classifier-edge-inference) | Downloads and benchmarks released models on inference engines and edge hardware |
 
 ## The Tool-Routing Task
 
