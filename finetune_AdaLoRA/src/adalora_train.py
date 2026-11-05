@@ -18,7 +18,7 @@ be called after every optimizer step.  This is handled by `AdaLoRAUpdateCallback
 Adapter locations
 -----------------
   Local   → finetune_AdaLoRA/adapters/{model}_{config}_{size}/
-  HF Hub  → kon172verma/intent-classifier-experiments/{version}/{model}_AdaLoRA_{config}_{size}_{timestamp}/
+  HF Hub  → kon171verma/intent-classifier-experiments/{version}/{model}_AdaLoRA_{config}_{size}_{timestamp}/
 
 Usage
 -----

@@ -26,7 +26,7 @@ _REPO_ROOT = Path(__file__).resolve().parent.parent
 # Keep this script independent from finetune_lib. Importing that package also
 # imports the evaluation and training stack, which requires PyTorch and is not
 # installed in the lightweight release-registry GitHub Actions job.
-DEFAULT_HF_EXPERIMENTS_REPO = "kon172verma/intent-classifier-experiments"
+DEFAULT_HF_EXPERIMENTS_REPO = "kon171verma/intent-classifier-experiments"
 DEFAULT_REGISTRY_PATH = _REPO_ROOT / "EXPERIMENTS.jsonl"
 KNOWN_FINETUNE_MODELS: dict[str, str] = {
     "smollm2-360m": "HuggingFaceTB/SmolLM2-360M-Instruct",

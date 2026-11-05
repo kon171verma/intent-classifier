@@ -26,7 +26,7 @@
   "final_eval_loss": 0.22195,
   "final_val_accuracy": 0.94,
   "final_train_accuracy": 0.98,
-  "hf_repo": "kon172verma/intent-classifier-experiments",
+  "hf_repo": "kon171verma/intent-classifier-experiments",
   "hf_subfolder": "v2.0/llama3.2-1b_DoRA+_C_1k_20260826-062643",
   "version": "v2.0",
   "log_history": [

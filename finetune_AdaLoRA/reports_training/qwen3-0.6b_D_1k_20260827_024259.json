@@ -24,7 +24,7 @@
   "final_eval_loss": 0.250996,
   "final_val_accuracy": 0.93,
   "final_train_accuracy": 1.0,
-  "hf_repo": "kon172verma/intent-classifier-experiments",
+  "hf_repo": "kon171verma/intent-classifier-experiments",
   "hf_subfolder": "v2.0/qwen3-0.6b_AdaLoRA_D_1k_20260827-024250",
   "hf_report_path": "reports/v2.0/adalora/reports_training/qwen3-0.6b_D_1k_20260827_024259.json",
   "version": "v2.0",

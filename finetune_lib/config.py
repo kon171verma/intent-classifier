@@ -91,8 +91,8 @@ QWEN3_FINETUNE_KEYS: frozenset[str] = frozenset({"qwen3-0.6b"})
 #       subfolder="v1.0/qwen2.5-0.5b_LoRA_B_1k_20260101-120000",
 #   )
 #   merged = model.merge_and_unload()
-HF_EXPERIMENTS_REPO: str = "kon172verma/intent-classifier-experiments"
-HF_RELEASE_REPO: str = "kon172verma/intent-classifier"
+HF_EXPERIMENTS_REPO: str = "kon171verma/intent-classifier-experiments"
+HF_RELEASE_REPO: str = "kon171verma/intent-classifier"
 
 # ── Version tracking ──────────────────────────────────────────────────────────
 # CURRENT_VERSION is the version folder that new experiments are pushed under.

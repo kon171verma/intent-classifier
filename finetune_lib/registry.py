@@ -17,7 +17,7 @@ Each line is one JSON object:
         "dataset_size": "1k",
         "timestamp": "20260101-120000",
         "run_tag": "qwen3-0.6b_C_1k",
-        "hf_repo": "kon172verma/intent-classifier-experiments",
+        "hf_repo": "kon171verma/intent-classifier-experiments",
         "hf_subfolder": "v1.0/qwen3-0.6b_LoRA_C_1k_20260101-120000",
     }
 """

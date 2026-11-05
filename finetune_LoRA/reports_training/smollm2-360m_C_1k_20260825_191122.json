@@ -26,7 +26,7 @@
   "final_eval_loss": 0.475097,
   "final_val_accuracy": 0.56,
   "final_train_accuracy": 0.66,
-  "hf_repo": "kon172verma/intent-classifier-experiments",
+  "hf_repo": "kon171verma/intent-classifier-experiments",
   "hf_subfolder": "v2.0/smollm2-360m_LoRA_C_1k_20260825-191112",
   "version": "v2.0",
   "log_history": [

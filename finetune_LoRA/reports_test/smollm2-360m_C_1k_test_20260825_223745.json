@@ -18,7 +18,7 @@
   "p95_latency_ms": 171.65,
   "avg_tokens_per_sec": 11.84,
   "peak_memory_mb": 805.3,
-  "hf_repo": "kon172verma/intent-classifier-experiments",
+  "hf_repo": "kon171verma/intent-classifier-experiments",
   "hf_subfolder": "v2.0/smollm2-360m_LoRA_C_1k_20260825-191112",
   "hf_report_path": "reports/v2.0/lora/reports_test/smollm2-360m_C_1k_test_20260825_223745.json",
   "per_tool_metrics": {

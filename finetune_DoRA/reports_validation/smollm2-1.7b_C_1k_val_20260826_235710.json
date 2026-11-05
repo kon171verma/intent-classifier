@@ -18,7 +18,7 @@
   "p95_latency_ms": 778.98,
   "avg_tokens_per_sec": 2.84,
   "peak_memory_mb": 3899.9,
-  "hf_repo": "kon172verma/intent-classifier-experiments",
+  "hf_repo": "kon171verma/intent-classifier-experiments",
   "hf_subfolder": "v2.0/smollm2-1.7b_DoRA_C_1k_20260826-224507",
   "hf_report_path": "reports/v2.0/dora/reports_validation/smollm2-1.7b_C_1k_val_20260826_235710.json",
   "per_tool_metrics": {},
